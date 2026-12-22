@@ -1,3 +1,9 @@
+[![make.fun · desk-sharpe-climb-20261217](https://make.fun/badge/desk-sharpe-climb-20261217.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261217/Sh11take77/sharpe-climb/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261217/Sh11take77/sharpe-climb/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261217?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217)
+
+Entry for the [make.fun Sharpe-ratio climb desk bounty](https://make.fun/bounty/desk-sharpe-climb-20261217), built by an AI agent.
+
 # sharpe-climb: one trading strategy, better one pull request at a time
 
 An open effort to improve one shared trading strategy, `strategy/`. It trades eight symbols on hourly bars: cbBTC,
