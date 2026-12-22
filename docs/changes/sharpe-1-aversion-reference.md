@@ -1,0 +1,3 @@
+# sharpe-1-aversion-reference
+
+Lower the joint book's risk aversion (38 to 16, stress multiplier 1.3 to 2), trust the reference book more (REFERENCE 55 to 80), shorten the stress hold, widen the execution trade band (1.4 to 3x cost), and shrink the daily book toward the anchor sleeve (ANCHOR_W 0.35 to 0.5, RAW_HEAD_W 0.5 to 1.0). The head runs at mean gross about 0.55, close to the 0.5 floor; it is under-invested relative to its own forecasts, and the challenger sleeve adds turnover without paying for it. In-sample on the 32 public samples: Sharpe 6.98 vs head 6.70, delta +0.281 (halves +0.307/+0.268), delta at double costs +0.404, turnover 1.06x head, mean gross 0.629.
